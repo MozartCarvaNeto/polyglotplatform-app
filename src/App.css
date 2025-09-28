@@ -1,0 +1,26 @@
+/* Estilos específicos do App */
+.app {
+  min-height: 100vh;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Animações suaves */
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+/* Melhorias para mobile */
+@media (max-width: 768px) {
+  .app-body {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,68 @@
+/* Tailwind CSS via CDN */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f0f2f5;
+}
+
+/* Estilo de barra de rolagem personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Estilo para a aba ativa na navegação lateral */
+.nav-item.active-tab {
+  background-color: #e0f2fe;
+  color: #1e40af;
+}
+
+/* Gradiente da marca Polyglot */
+.polyglot-gradient {
+  background-image: linear-gradient(to right, #D32E9A, #843FA8, #F27B35);
+}
+
+/* Efeito de brilho para o botão Polyglot Plus */
+.polyglot-plus-glow {
+  box-shadow: 0 0 15px rgba(211, 46, 154, 0.6);
+}
+
+/* Estilo para abas ativas no Painel Administrativo */
+.admin-tab.active {
+  border-color: #843FA8;
+  background-color: #f3e8ff;
+  color: #843FA8;
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+  .mobile-hidden {
+    display: none;
+  }
+  .mobile-full-width {
+    width: 100%;
+  }
+  .mobile-stack {
+    flex-direction: column;
+  }
+  .mobile-p-2 {
+    padding: 0.5rem;
+  }
+  .mobile-text-center {
+    text-align: center;
+  }
+}
